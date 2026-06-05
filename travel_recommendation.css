@@ -1,0 +1,104 @@
+:root {
+    --deep-ocean-blue: #003B5C; /* Dark, professional blue from palette */
+    --sunset-orange: #FF6B35;   /* Energetic orange from palette */
+    --sky-white: #FFFFFF;       /* Clean white from palette */
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F9FA;
+    color: #333;
+}
+nav {
+    display: flex;
+    align-items: center;
+    background-color: #003B5C; /* Deep Ocean Blue */
+    padding: 0.5rem 2rem;
+}
+.nav-left {
+    display: flex;
+    align-items: center;
+    flex-grow: 1; /* This pushes the search bar to the far right */
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    margin-right: 3rem;
+}
+.logo-container img {
+    height: 50px;
+    background-color: var(--sky-white); /* Add white background behind logo if needed */
+    border-radius: 5px;
+    padding: 2px;
+}
+.nav-links {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+}
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+.nav-links a:hover {
+    color: var(--sunset-orange);
+}
+.search-container {
+    display: flex;
+    align-items: center;
+      background-color: #FFFFFF; /* Sky White */
+    border-radius: 50px; /* Pill shape */
+    padding: 0.3rem 0.5rem;
+}
+.search-icon {
+    font-size: 1.2rem;
+    margin-left: 0.8rem;
+    color: var(--deep-ocean-blue);
+}
+#searchBar {
+    border: none;
+    outline: none;
+    padding: 0.5rem 0.5rem;
+    width: 250px;
+    background: transparent;
+    font-size: 1rem;
+    color: #333;
+}
+.search-container button {
+     background-color: #FF6B35; /* Sunset Orange */
+    color: var(--sky-white);
+    border: none;
+    border-radius: 20px; /* Pill-shaped buttons inside */
+    padding: 0.5rem 1.2rem;
+    margin-left: 0.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.1s;
+}
+.search-container button:hover {
+    background-color: #E55A28;
+}
+.search-container button:active {
+    transform: scale(0.97);
+}
+.content, main {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+h1 {
+    color: var(--deep-ocean-blue);
+}
+#results {
+    margin-top: 2rem;
+    text-align: left;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
